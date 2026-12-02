@@ -2,37 +2,69 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Gone for a Cuppa</title>
+  <title>Vote NDP | Vote Green</title>
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Handwritten script font -->
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
-
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     html, body {
       margin: 0;
       padding: 0;
       width: 100%;
       height: 100%;
-      background-color: #ffffff;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .vote {
+      width: 100%;
+      height: 50%;
       display: flex;
       justify-content: center;
       align-items: center;
-      font-family: 'Dancing Script', cursive;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .ndp {
+      background-color: #F58220;
+      color: #ffffff;
+    }
+
+    .green {
+      background-color: #3D8B40;
+      color: #ffffff;
     }
 
     h1 {
-      color: #000000;
-      font-size: clamp(64px, 10vw, 128px);
+      font-size: clamp(48px, 12vw, 150px);
+      font-weight: 800;
       margin: 0;
-      text-align: center;
+      padding: 10px;
+      line-height: 1;
+      letter-spacing: 2px;
     }
+
   </style>
 </head>
+
 <body>
 
-  <h1>Gone for a Cuppa</h1>
+  <section class="vote ndp">
+    <h1>VOTE NDP</h1>
+  </section>
+
+  <section class="vote green">
+    <h1>VOTE GREEN</h1>
+  </section>
 
 </body>
 </html>
